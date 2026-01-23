@@ -133,3 +133,78 @@ class PagePaiement extends StatelessWidget {
     );
   }
 }
+
+class pageprofit extends StatefulWidget {
+  const pageprofit({super.key});
+
+  @override
+  State<pageprofit> createState() => _pageprofitState();
+}
+
+class _pageprofitState extends State<pageprofit> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        backgroundColor: Colors.blue[900],
+        elevation: 1,
+        title: const Text(
+          "mon Profit",
+          style: TextStyle(
+            color: Colors.black54,
+            fontSize: 12,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+      ),
+
+      body: Column(
+        children: [
+          Card(
+            margin: const EdgeInsets.all(12),
+            color: Colors.grey,
+            child: Padding(
+              padding: EdgeInsets.all(12),
+              child: Column(
+                children: [
+                  CircleAvatar(
+                    radius: 10,
+                    backgroundColor: Colors.lightGreen,
+                    child: Icon(
+                      Icons.person_2_outlined,
+                      color: Colors.blueGrey,
+
+                      size: 70,
+                    ),
+                  ),
+                  SizedBox(height: 20),
+                  Text(
+                    "christian mk",
+                    style: TextStyle(
+                      color: Colors.blue,
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                      fontFamily: 'roboto',
+                      letterSpacing: 1.2,
+                    ),
+                  ),
+                  SizedBox(height: 20),
+                  Text(
+                    "developpeur",
+                    style: TextStyle(
+                      color: Colors.blue,
+                      fontSize: 24,
+                      fontWeight: FontWeight.bold,
+                      fontFamily: 'roboto',
+                      letterSpacing: 1.2,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+}
